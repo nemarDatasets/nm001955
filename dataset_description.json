@@ -1,0 +1,20 @@
+{
+  "Name": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Qi Huang",
+    "Li Jiang",
+    "Dapeng Yang",
+    "Hong Liu"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/j4pm6s3fzy",
+      "URL": "https://doi.org/10.17632/j4pm6s3fzy",
+      "Version": "2"
+    }
+  ],
+  "Version": "1.0.0"
+}
