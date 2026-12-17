@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Qi Huang": {},
+    "Li Jiang": {},
+    "Dapeng Yang": {},
+    "Hong Liu": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/j4pm6s3fzy",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001955",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001955",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "10.79 MB (194 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Raw surface electromyography (EMG) recordings from 8 subjects collected across 24 sessions each, intended for studying long-term myoelectric signal recognition with adaptive learning and the upper bound of misclassification risk. Each recording contains 7 EMG channels sampled at 1000 Hz with accompanying motion labels. The data were converted to BIDS, with EDF signal files and events files marking motion label changes.",
+  "methods_description": "Seven-channel EMG was recorded at 1000 Hz, with 4000 samples (4.0 s) per session. Original .dat files (7 EMG channels plus a label column) were converted to EDF, and motion label changes were written to events.tsv.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "myoelectric signal recognition"
+    },
+    {
+      "term": "adaptive learning"
+    },
+    {
+      "term": "long-term recognition"
+    },
+    {
+      "term": "motion classification"
+    }
+  ],
+  "source_hash": "6a7ff85a12a1b4ac8fe1ae38b834f9ff0a98b68c35dcebd876626504378b70c4"
+}
