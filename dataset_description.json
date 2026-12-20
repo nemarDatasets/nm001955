@@ -16,5 +16,12 @@
       "Version": "2"
     }
   ],
-  "Version": "1.0.0"
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3390/s17061370",
+    "https://doi.org/10.17632/j4pm6s3fzy"
+  ],
+  "EthicsApprovals": [
+    "All the experimental protocols of this study were approved by the Ethical Committee of Harbin Institute of Technology and conformed to the Declaration of Helsinki. All subjects were fully informed about the procedures, risk, and benefits of the study, and written informed consent was obtained from all subjects before the study (Huang et al., Sensors 2017, doi:10.3390/s17061370)."
+  ],
+  "Version": "1.0.1"
 }

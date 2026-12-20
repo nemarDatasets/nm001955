@@ -9,7 +9,7 @@
     "EMGReference": "n/a",
     "EMGGround": "n/a",
     "EMGPlacementScheme": "Other",
-    "EMGPlacementSchemeDescription": "7 surface EMG channels from upper limb, placement per Huang et al. 2018 adaptive learning EMG study",
+    "EMGPlacementSchemeDescription": "7 surface EMG channels from upper limb, placement per Huang et al. 2017 (doi:10.3390/s17061370) adaptive learning EMG study",
     "EEGChannelCount": 0,
     "EOGChannelCount": 0,
     "ECGChannelCount": 0,

@@ -1,2 +1,5 @@
-1.0.0 2026-12-17
-  - Initial BIDS conversion from https://doi.org/10.17632/j4pm6s3fzy (Version 2).
+1.0.1	2026-12-20
+	- Added verified Ethical Committee of Harbin Institute of Technology approval and informed consent statement (Huang et al., Sensors 2017, doi:10.3390/s17061370) to dataset_description.json and README.md, wrote official NEMAR CC-BY-4.0 LICENSE, documented exact 192 sessions and directory layout, and bumped Version to 1.0.1.
+
+1.0.0	2026-12-17
+	- Initial BIDS conversion from https://doi.org/10.17632/j4pm6s3fzy (Version 2).
