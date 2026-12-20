@@ -1,12 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
+  "description": "Raw surface electromyography (EMG) dataset from 8 subjects, each recorded over 24 sessions, with 7 EMG channels sampled at 1000 Hz and accompanying motion labels. It was collected to study long-term myoelectric pattern recognition with unsupervised adaptive learning, and in particular the upper bound of the misclassification risk. The data were converted to BIDS as EDF files with motion-label events.",
+  "methods_description": "Seven-channel surface EMG was recorded at 1000 Hz for 4.0 s per recording (4000 samples). Each session has one recording, with 24 sessions per subject. Source .dat files with 7 EMG channels and a motion label column were converted to EDF, and motion label changes were written to events.tsv files. Protocols were approved by the Ethical Committee of Harbin Institute of Technology, and all subjects gave written informed consent.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Qi Huang": {},
+    "Qi Huang": {
+      "orcid": "0000-0003-0625-0126"
+    },
     "Li Jiang": {},
-    "Dapeng Yang": {},
+    "Dapeng Yang": {
+      "orcid": "0000-0003-2884-3854"
+    },
     "Hong Liu": {}
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "myoelectric signal recognition"
+    },
+    {
+      "term": "adaptive learning"
+    },
+    {
+      "term": "pattern recognition"
+    },
+    {
+      "term": "long-term recording"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/j4pm6s3fzy",
@@ -22,16 +53,18 @@
       "identifier": "https://nemar.org/dataset/nm001955",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/s17061370",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "10.79 MB (194 files)"
   ],
@@ -42,29 +75,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Raw surface electromyography (EMG) recordings from 8 subjects collected across 24 sessions each, intended for studying long-term myoelectric signal recognition with adaptive learning and the upper bound of misclassification risk. Each recording contains 7 EMG channels sampled at 1000 Hz with accompanying motion labels. The data were converted to BIDS, with EDF signal files and events files marking motion label changes.",
-  "methods_description": "Seven-channel EMG was recorded at 1000 Hz, with 4000 samples (4.0 s) per session. Original .dat files (7 EMG channels plus a label column) were converted to EDF, and motion label changes were written to events.tsv.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "myoelectric signal recognition"
-    },
-    {
-      "term": "adaptive learning"
-    },
-    {
-      "term": "long-term recognition"
-    },
-    {
-      "term": "motion classification"
-    }
-  ],
-  "source_hash": "6a7ff85a12a1b4ac8fe1ae38b834f9ff0a98b68c35dcebd876626504378b70c4"
+  "source_hash": "9fe7ca4eda3ee2259c94bb7929c566a96a6f875d8b4522caafa05370d8121356"
 }
