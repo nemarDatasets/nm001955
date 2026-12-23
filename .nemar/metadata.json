@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
-  "description": "Surface EMG root-mean-square envelope recordings from 8 subjects, each recorded over 24 sessions, with 7 forearm channels sampled at 100 Hz during eight hand and wrist movements. A derivative dataset: the electrodes output a smoothed RMS envelope rather than the raw EMG signal.",
-  "methods_description": "Seven electrodes output a smoothed RMS envelope (0-5 V), acquired at 100 Hz; 4000 samples per session, 24 sessions per subject. Source .dat files were converted to EDF in volts and motion labels written to events.tsv.",
+  "description": "Surface electromyography (EMG) root-mean-square envelope recordings from eight able-bodied subjects performing eight hand and wrist movements, with 24 sessions per subject recorded every half hour over one day. The BIDS derivative was converted from a Mendeley Data deposit and supports research on long-term myoelectric pattern recognition and adaptive learning. Seven Otto Bock electrodes around the forearm provided smoothed RMS envelopes sampled at 100 Hz.",
+  "methods_description": "Seven Otto Bock electrodes placed around the forearm output an on-board smoothed RMS envelope (0-5 V). Eight subjects performed eight hand and wrist motions across 24 sessions, one every half hour. Only samples from contractions above 20% of maximum voluntary contraction were kept, giving 4000 samples per session (500 per motion) at 100 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,19 +23,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "surface EMG"
+      "term": "EMG"
     },
     {
-      "term": "myoelectric signal recognition"
+      "term": "myoelectric pattern recognition"
     },
     {
       "term": "adaptive learning"
     },
     {
-      "term": "pattern recognition"
+      "term": "hand and wrist movements"
     },
     {
-      "term": "long-term recording"
+      "term": "long-term recognition"
     }
   ],
   "related_identifiers": [
@@ -57,7 +57,7 @@
     {
       "identifier": "10.3390/s17061370",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -66,7 +66,7 @@
     "emg"
   ],
   "sizes": [
-    "10.79 MB (194 files)"
+    "21.42 MB (386 files)"
   ],
   "formats": [
     ".edf",
@@ -75,5 +75,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "9fe7ca4eda3ee2259c94bb7929c566a96a6f875d8b4522caafa05370d8121356"
+  "source_hash": "46862373a0e2cc73ce52456f483b668fcd191dcc28f5947eed2154a8ea8c72cb"
 }
