@@ -8,7 +8,7 @@ Automated signal quality and feasibility summary for `Data for: The upper bound 
 - **NeuralReport Mode**: metadata_timeline_qc
 - **Subjects Analyzed**: 8
 - **Recordings Loaded**: 192 / 192
-- **Total Recording Duration**: 0.2133 hours
-- **Sampling Frequencies (Hz)**: 1000.0
+- **Total Recording Duration**: 2.1333 hours
+- **Sampling Frequencies (Hz)**: 100.0
 - **Channel Counts**: {'min': 7, 'max': 7, 'median': 7.0, 'unique': [7]}
 - **Bad Channel Fraction**: 0.0000

@@ -1,0 +1,25 @@
+{
+    "TaskName": "handwrist",
+    "Manufacturer": "Otto Bock",
+    "PowerLineFrequency": "n/a",
+    "SamplingFrequency": 100,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 40.0,
+    "RecordingType": "discontinuous",
+    "EMGReference": "n/a",
+    "EMGGround": "n/a",
+    "EMGPlacementScheme": "Other",
+    "EMGPlacementSchemeDescription": "7 electrodes distributed uniformly around the forearm at the forearm muscle bulge (Huang et al. 2017, doi:10.3390/s17061370)",
+    "EEGChannelCount": 0,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 7,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "HardwareFilters": {
+        "ElectrodeOutput": {
+            "Description": "Electrodes output a regularized (0-5 V), smoothed root mean square (RMS) signal; output bandwidth 0-25 Hz"
+        }
+    },
+    "TaskDescription": "Eight hand and wrist movements (Huang et al. 2017)"
+}

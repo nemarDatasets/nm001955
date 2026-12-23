@@ -1,0 +1,8 @@
+name	type	units	description
+EMG1	EMG	V	Electrode RMS envelope output
+EMG2	EMG	V	Electrode RMS envelope output
+EMG3	EMG	V	Electrode RMS envelope output
+EMG4	EMG	V	Electrode RMS envelope output
+EMG5	EMG	V	Electrode RMS envelope output
+EMG6	EMG	V	Electrode RMS envelope output
+EMG7	EMG	V	Electrode RMS envelope output

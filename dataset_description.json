@@ -1,7 +1,7 @@
 {
   "Name": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Qi Huang",
@@ -23,5 +23,15 @@
   "EthicsApprovals": [
     "All the experimental protocols of this study were approved by the Ethical Committee of Harbin Institute of Technology and conformed to the Declaration of Helsinki. All subjects were fully informed about the procedures, risk, and benefits of the study, and written informed consent was obtained from all subjects before the study (Huang et al., Sensors 2017, doi:10.3390/s17061370)."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2",
+  "GeneratedBy": [
+    {
+      "Name": "Electrode on-board RMS processing (Otto Bock)",
+      "Description": "Electrodes output a smoothed root mean square envelope (0-5 V) instead of the raw EMG signal (Huang et al. 2017, doi:10.3390/s17061370)."
+    },
+    {
+      "Name": "BIDS conversion",
+      "Description": "Upstream .dat columns 1-7 written to EDF at 100 Hz in volts; column 8 written to events.tsv."
+    }
+  ]
 }

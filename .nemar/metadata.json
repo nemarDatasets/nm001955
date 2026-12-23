@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
-  "description": "Raw surface electromyography (EMG) dataset from 8 subjects, each recorded over 24 sessions, with 7 EMG channels sampled at 1000 Hz and accompanying motion labels. It was collected to study long-term myoelectric pattern recognition with unsupervised adaptive learning, and in particular the upper bound of the misclassification risk. The data were converted to BIDS as EDF files with motion-label events.",
-  "methods_description": "Seven-channel surface EMG was recorded at 1000 Hz for 4.0 s per recording (4000 samples). Each session has one recording, with 24 sessions per subject. Source .dat files with 7 EMG channels and a motion label column were converted to EDF, and motion label changes were written to events.tsv files. Protocols were approved by the Ethical Committee of Harbin Institute of Technology, and all subjects gave written informed consent.",
+  "description": "Surface EMG root-mean-square envelope recordings from 8 subjects, each recorded over 24 sessions, with 7 forearm channels sampled at 100 Hz during eight hand and wrist movements. A derivative dataset: the electrodes output a smoothed RMS envelope rather than the raw EMG signal.",
+  "methods_description": "Seven electrodes output a smoothed RMS envelope (0-5 V), acquired at 100 Hz; 4000 samples per session, 24 sessions per subject. Source .dat files were converted to EDF in volts and motion labels written to events.tsv.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Qi Huang": {
       "orcid": "0000-0003-0625-0126"

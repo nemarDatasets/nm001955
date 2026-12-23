@@ -1,3 +1,8 @@
+1.0.2	2026-12-23
+	- Corrected the sampling rate from 1000 Hz to 100 Hz and the units from uV to V; regenerated all 192 EDF files from the source .dat files.
+	- Marked the dataset as a derivative (RMS envelope from the electrodes) and the recordings as discontinuous.
+	- Renamed the task label from rest to handwrist and gave events their true durations.
+
 1.0.1	2026-12-20
 	- Added verified Ethical Committee of Harbin Institute of Technology approval and informed consent statement (Huang et al., Sensors 2017, doi:10.3390/s17061370) to dataset_description.json and README.md, wrote official NEMAR CC-BY-4.0 LICENSE, documented exact 192 sessions and directory layout, and bumped Version to 1.0.1.
 
