@@ -4,7 +4,7 @@ Surface EMG root-mean-square (RMS) envelope recordings of eight hand and wrist m
 
 ## Source
 
-Huang, Q., Jiang, L., Yang, D., & Liu, H. Mendeley Data, Version 2. https://doi.org/10.17632/j4pm6s3fzy (CC-BY-4.0). Only the raw data folder (`RawEMGData`, 8 subjects x 24 session files) was converted. The classification result folders (`CCSResult`, `RCSResult`, `ZCSResult`) are not included.
+Huang, Q., Jiang, L., Yang, D., & Liu, H. Mendeley Data, Version 2. https://doi.org/10.17632/j4pm6s3fzy.2 (CC-BY-4.0). Only the raw data folder (`RawEMGData`, 8 subjects x 24 session files) was converted. The classification result folders (`CCSResult`, `RCSResult`, `ZCSResult`) are not included.
 
 The acquisition details below come from Huang et al. (2017), Sensors 17(6):1370, https://doi.org/10.3390/s17061370. The Mendeley record does not link this article; it was identified because its protocol matches the record (8 subjects, 24 sessions each recorded every half hour, 4000 samples per session, 500 per motion, 7 channels).
 
