@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
-  "description": "Surface electromyography (EMG) root-mean-square envelope recordings from eight able-bodied subjects performing eight hand and wrist movements, with 24 sessions per subject recorded every half hour over one day. The BIDS derivative was converted from a Mendeley Data deposit and supports research on long-term myoelectric pattern recognition and adaptive learning. Seven Otto Bock electrodes around the forearm provided smoothed RMS envelopes sampled at 100 Hz.",
-  "methods_description": "Seven Otto Bock electrodes placed around the forearm output an on-board smoothed RMS envelope (0-5 V). Eight subjects performed eight hand and wrist motions across 24 sessions, one every half hour. Only samples from contractions above 20% of maximum voluntary contraction were kept, giving 4000 samples per session (500 per motion) at 100 Hz.",
+  "description": "Surface EMG root-mean-square envelope recordings of eight hand and wrist movements from eight able-bodied subjects. Each subject completed 24 sessions, one every half hour over a day, to support research on long-term myoelectric pattern recognition with adaptive learning. This is a BIDS derivative of a Mendeley Data deposit, in which the electrodes output a smoothed RMS envelope rather than raw EMG.",
+  "methods_description": "Seven Otto Bock electrodes were placed around the forearm, and their on-board processing output a smoothed RMS envelope (0-5 V). The signal was stored at 100 Hz, and only samples from contractions above 20% of maximum voluntary contraction were kept. Each session has 4000 samples, with 500 per motion. Sessions were recorded every half hour during one day.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,16 +26,19 @@
       "term": "EMG"
     },
     {
-      "term": "myoelectric pattern recognition"
+      "term": "myoelectric control"
+    },
+    {
+      "term": "pattern recognition"
     },
     {
       "term": "adaptive learning"
     },
     {
-      "term": "hand and wrist movements"
+      "term": "long-term recognition"
     },
     {
-      "term": "long-term recognition"
+      "term": "hand and wrist movements"
     }
   ],
   "related_identifiers": [
@@ -75,5 +78,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "46862373a0e2cc73ce52456f483b668fcd191dcc28f5947eed2154a8ea8c72cb"
+  "source_hash": "b810206d72b0181d2c5cba8f7ae1ebfd790a6896a7cb012d6292c18e9189f04e"
 }
