@@ -33,5 +33,6 @@
       "Name": "BIDS conversion",
       "Description": "Upstream .dat columns 1-7 written to EDF at 100 Hz in volts; column 8 written to events.tsv."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001955"
 }
