@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning",
-  "description": "Surface EMG root-mean-square envelope recordings of eight hand and wrist movements from eight able-bodied subjects. Each subject completed 24 sessions, one every half hour over a day, to support research on long-term myoelectric pattern recognition with adaptive learning. This is a BIDS derivative of a Mendeley Data deposit, in which the electrodes output a smoothed RMS envelope rather than raw EMG.",
-  "methods_description": "Seven Otto Bock electrodes were placed around the forearm, and their on-board processing output a smoothed RMS envelope (0-5 V). The signal was stored at 100 Hz, and only samples from contractions above 20% of maximum voluntary contraction were kept. Each session has 4000 samples, with 500 per motion. Sessions were recorded every half hour during one day.",
+  "description": "Surface EMG root-mean-square envelope recordings of eight hand and wrist movements from eight able-bodied subjects, each recorded across 24 sessions at half-hour intervals over one day. Seven Otto Bock electrodes around the forearm captured the data, which support research on long-term myoelectric pattern recognition and adaptive learning. This BIDS derivative converts the raw data folder of a Mendeley Data deposit to EDF with event annotations.",
+  "methods_description": "Seven Otto Bock electrodes placed around the forearm output a smoothed RMS envelope (0-5 V). Each of 24 sessions per subject contains 4000 samples (500 per motion) at 100 Hz. Only samples from contractions above 20% of the maximum voluntary contraction were retained, so recordings are discontinuous.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,9 +33,6 @@
     },
     {
       "term": "adaptive learning"
-    },
-    {
-      "term": "long-term recognition"
     },
     {
       "term": "hand and wrist movements"
@@ -69,14 +66,15 @@
     "emg"
   ],
   "sizes": [
-    "21.42 MB (386 files)"
+    "10.63 MB (193 files)"
   ],
   "formats": [
     ".edf",
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "b810206d72b0181d2c5cba8f7ae1ebfd790a6896a7cb012d6292c18e9189f04e"
+  "source_hash": "d29916a0900e942045b973935725a07462398b4143aa66af0a1676b27400f762"
 }
