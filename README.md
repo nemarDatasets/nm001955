@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001955-blue)](https://doi.org/10.82901/nemar.nm001955)
+
 # Data for: The upper bound of the misclassification risk for the long-term myoelectric signal recognition based on the adaptive learning
 
 Surface EMG root-mean-square (RMS) envelope recordings of eight hand and wrist movements, converted to BIDS. This is a **derivative** dataset: the electrodes themselves output a smoothed RMS envelope (0-5 V), not the raw EMG signal.
